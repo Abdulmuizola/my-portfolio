@@ -6,7 +6,7 @@ function Hero() {
     <div id="hero" className="hero">
       <p className="header">Hi, my name is</p>
       <div className="typewriter">
-        <h1 className="name">Muhammad Abdulmuiz</h1>
+        <h1 className="name">Abdulmuiz</h1>
       </div>
       <h1 className="build">I build things for the web.</h1>
       <p className="summary">

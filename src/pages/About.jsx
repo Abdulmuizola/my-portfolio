@@ -10,7 +10,7 @@ function About() {
       <div ref={ref} className={`about ${inView ? "glow-up" : ""}`}>
         <div className="left">
           <P>
-            Hello! my name is Abdulmuiz and i have fun coding. From the moment I
+            Hello! my name is Muhammad Abdulmuiz and i have fun coding. From the moment I
             wrote my first line of code, I Knew I was hooked into the world of
             software development.
           </P>
@@ -36,7 +36,7 @@ function About() {
           </ul>
         </div>
         <div className="right">
-          <img className="image" />
+          <img className="image" src="src/assets/4.jpg" />
         </div>
       </div>
     </div>
